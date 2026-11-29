@@ -4,7 +4,7 @@
 
 ;; Author: c0ptr
 ;; Version: 0.2.0
-;; Package-Requires: ((emacs "27.1"))
+;; Package-Requires: ((emacs "30.1"))
 ;; Keywords: convenience, languages, tools
 ;; URL: https://github.com/c0ptr/comment-translator
 
